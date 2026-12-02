@@ -1,0 +1,8 @@
+Public HTTPS URL: https://[YOUR_SUBDOMAIN].freedev.app
+GitHub Repository URL: https://github.com/azizamyrzakhanova24/personal-portfolio
+Final Commit Identifier: [PASTE_GIT_COMMIT_HASH_HERE]
+Test Credentials: None required (public static website; no authentication implemented)
+Known Limitations:
+1. Client-side language switching relies on JavaScript enabled in the browser (falls back to English HTML content if JS is disabled).
+2. InfinityFree free subdomain hosting may require up to 24 hours for SSL certificate propagation and does not support server-side email delivery, so contact is provided safely via GitHub.
+3. Static cake gallery currently displays curated local images without dynamic lightbox zooming.
